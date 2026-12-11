@@ -1,0 +1,6 @@
+{
+  "name": "Nook",
+  "description": "Your little space for big ideas. Offline-first desktop productivity app combining floating sticky notes, tasks, daily planner, calendar, Pomodoro focus timer, and widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

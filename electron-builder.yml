@@ -1,0 +1,25 @@
+appId: com.nook.desktop
+productName: Nook
+copyright: Copyright © 2026 Nook
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Nook-Setup-${version}-x64.exe
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Nook
+  uninstallDisplayName: Nook
+  deleteAppDataOnUninstall: false
